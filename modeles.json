@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "6.6",
-    "date_verification": "2026-11-03",
+    "version": "6.7",
+    "date_verification": "2026-11-30",
     "devise": "USD par million de tokens",
     "perimetre": "Deux contextes distincts. Agents internes Synergetik : acces via OpenRouter, tarifs de reference des editeurs, hors frais de rechargement (5,5 % carte, 5 % crypto, 0 % en BYOK sous 25 000 USD par mois). Delivery client : OpenRouter hors schema, acces direct chez l editeur ou poids auto-heberges, les tarifs servent de base de negociation et non de prix final.",
     "avertissement": "Les scores d adequation sont une notation editoriale 0-100 calibree sur les benchmarks publics cites en bas de page. Ils orientent un premier choix, ils ne remplacent pas un test sur vos propres taches.",
@@ -439,6 +439,12 @@
         "version": "6.6",
         "auteur": "passe de verification",
         "resume": "Rapprochement machine avec l extrait API OpenRouter : 25 correspondances sur 36, 3 modeles mis a jour et horodates au 03/11/2026. Prix revus : DeepSeek V4 Pro a 0,9 / 1,5 $, DeepSeek V4 Flash a 0,09 / 0,18 $, GLM-5.3 Flash a 0,0399 / 0,0784 $. Aucun ecart de contexte detecte, fenetres confirmees pour les 25 modeles apparies. Prix confirmes sans changement pour les 23 autres. Absents de l extrait OpenRouter, laisses inchanges : Gemini 3.1 Pro, Qwen3.8 Max, Magistral Medium, Mistral Medium 3.5, Nemotron 3 Ultra, Mistral Large 3, Devstral 2, Mistral Small 4, Ministral 3 8B, Gemma 4 31B, Nemotron 3 Super. Toujours a instruire : statut promo et note de GPT-5.6 Sol a realigner sur les tarifs courants."
+      },
+      {
+        "date": "2026-11-30",
+        "version": "6.7",
+        "auteur": "passe de verification",
+        "resume": "Rapprochement machine avec l extrait API OpenRouter : 25 correspondances sur 36, 3 modeles mis a jour et horodates au 30/11/2026. Prix revus : Kimi K2.7 Code a 0,63 / 3,5 $, DeepSeek V4 Pro a 0,747074 / 1,5063 $, GLM-5.3 Flash a 0,0356 / 0,0815 $. Aucun ecart de contexte detecte, fenetres confirmees pour les 25 modeles apparies. Prix confirmes sans changement pour les 22 autres. Absents de l extrait OpenRouter, laisses inchanges : Gemini 3.1 Pro, Qwen3.8 Max, Magistral Medium, Mistral Medium 3.5, Nemotron 3 Ultra, Mistral Large 3, Devstral 2, Mistral Small 4, Ministral 3 8B, Gemma 4 31B, Nemotron 3 Super. Toujours a instruire : statut promo et note de GPT-5.6 Sol a realigner sur les tarifs courants."
       }
     ]
   },
@@ -1063,7 +1069,7 @@
       "editeur": "Moonshot",
       "slug": "moonshotai/kimi-k2.7-code",
       "palier": "intermediaire",
-      "prix_entree": 0.6,
+      "prix_entree": 0.63,
       "prix_sortie": 3.5,
       "contexte": 262144,
       "poids_ouverts": true,
@@ -1076,7 +1082,7 @@
       "empreinte": "",
       "vitesse": "rapide",
       "statut": "actif",
-      "verifie_le": "2026-10-29",
+      "verifie_le": "2026-11-30",
       "note": "Endpoint code specialise au meme prix que le generaliste K2.6. Cache en lecture a 0,19 $, taille pour les boucles d agent qui relisent un depot.",
       "scores": {
         "agent-code": 80,
@@ -1171,8 +1177,8 @@
       "editeur": "DeepSeek",
       "slug": "deepseek/deepseek-v4-pro",
       "palier": "intermediaire",
-      "prix_entree": 0.9,
-      "prix_sortie": 1.5,
+      "prix_entree": 0.747074,
+      "prix_sortie": 1.5063,
       "contexte": 1048576,
       "poids_ouverts": true,
       "europe": false,
@@ -1184,7 +1190,7 @@
       "empreinte": "893 Go FP8, 3,2 To BF16",
       "vitesse": "moyenne",
       "statut": "actif",
-      "verifie_le": "2026-11-03",
+      "verifie_le": "2026-11-30",
       "note": "Prix heure creuse. Tarif plein a 1,32 $ / 3,96 $ depuis le 16/08/2026. Fenetre heures creuses entre 12H et 3h (heure ete France). Le mode reflexion genere beaucoup de tokens de sortie factures.",
       "scores": {
         "agent-code": 80,
@@ -1639,8 +1645,8 @@
       "editeur": "Z.ai",
       "slug": "z-ai/glm-5.3-flash",
       "palier": "micro",
-      "prix_entree": 0.0399,
-      "prix_sortie": 0.0784,
+      "prix_entree": 0.0356,
+      "prix_sortie": 0.0815,
       "contexte": 1048576,
       "poids_ouverts": true,
       "europe": false,
@@ -1652,7 +1658,7 @@
       "empreinte": "306 Gio FP8",
       "vitesse": "tres rapide",
       "statut": "actif",
-      "verifie_le": "2026-11-03",
+      "verifie_le": "2026-11-30",
       "note": "Plancher tarifaire du marche avec DeepSeek V4 Flash. La promotion de lancement a 0,075 / 0,25 $ a pris fin le 09/09/2026, les 0,15 / 0,50 $ affiches ici sont le tarif de liste. 1 M de contexte sans palier long contexte, poids MIT, 320 B pour 18 B actifs.",
       "scores": {
         "agent-code": 58,
