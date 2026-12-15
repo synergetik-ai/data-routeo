@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "6.7",
-    "date_verification": "2026-11-30",
+    "version": "6.8",
+    "date_verification": "2026-12-15",
     "devise": "USD par million de tokens",
     "perimetre": "Deux contextes distincts. Agents internes Synergetik : acces via OpenRouter, tarifs de reference des editeurs, hors frais de rechargement (5,5 % carte, 5 % crypto, 0 % en BYOK sous 25 000 USD par mois). Delivery client : OpenRouter hors schema, acces direct chez l editeur ou poids auto-heberges, les tarifs servent de base de negociation et non de prix final.",
     "avertissement": "Les scores d adequation sont une notation editoriale 0-100 calibree sur les benchmarks publics cites en bas de page. Ils orientent un premier choix, ils ne remplacent pas un test sur vos propres taches.",
@@ -445,6 +445,12 @@
         "version": "6.7",
         "auteur": "passe de verification",
         "resume": "Rapprochement machine avec l extrait API OpenRouter : 25 correspondances sur 36, 3 modeles mis a jour et horodates au 30/11/2026. Prix revus : Kimi K2.7 Code a 0,63 / 3,5 $, DeepSeek V4 Pro a 0,747074 / 1,5063 $, GLM-5.3 Flash a 0,0356 / 0,0815 $. Aucun ecart de contexte detecte, fenetres confirmees pour les 25 modeles apparies. Prix confirmes sans changement pour les 22 autres. Absents de l extrait OpenRouter, laisses inchanges : Gemini 3.1 Pro, Qwen3.8 Max, Magistral Medium, Mistral Medium 3.5, Nemotron 3 Ultra, Mistral Large 3, Devstral 2, Mistral Small 4, Ministral 3 8B, Gemma 4 31B, Nemotron 3 Super. Toujours a instruire : statut promo et note de GPT-5.6 Sol a realigner sur les tarifs courants."
+      },
+      {
+        "date": "2026-12-15",
+        "version": "6.8",
+        "auteur": "passe de verification",
+        "resume": "Rapprochement machine avec l extrait API OpenRouter : 25 correspondances sur 36, 5 modeles mis a jour et horodates au 15/12/2026. Prix revus : GPT-5.6 Sol a 5 / 30 $, Kimi K3 a 1,5 / 7,5 $, GLM-5.3 a 0,0697 / 1,4 $, DeepSeek V4 Pro a 0,73022 / 1,5777 $, GLM-5.3 Flash a 0,042 / 0,184 $. Aucun ecart de contexte detecte, fenetres confirmees pour les 25 modeles apparies. Prix confirmes sans changement pour les 21 autres. Absents de l extrait OpenRouter, laisses inchanges : Gemini 3.1 Pro, Qwen3.8 Max, Magistral Medium, Mistral Medium 3.5, Nemotron 3 Ultra, Mistral Large 3, Devstral 2, Mistral Small 4, Ministral 3 8B, Gemma 4 31B, Nemotron 3 Super."
       }
     ]
   },
@@ -637,8 +643,8 @@
       "editeur": "OpenAI",
       "slug": "openai/gpt-5.6-sol",
       "palier": "frontiere",
-      "prix_entree": 4,
-      "prix_sortie": 20,
+      "prix_entree": 5,
+      "prix_sortie": 30,
       "contexte": 1050000,
       "poids_ouverts": false,
       "europe": false,
@@ -650,7 +656,7 @@
       "empreinte": "",
       "vitesse": "moyenne",
       "statut": "promo",
-      "verifie_le": "2026-10-14",
+      "verifie_le": "2026-12-15",
       "note": "Baisse du 21/08/2026, de 5 / 30 a 4 / 20 $. OpenAI garantit ce tarif au moins jusqu au 21/11/2026 : c est un plancher de garantie et non une date d expiration, aucun tarif posterieur n a ete publie. Les endpoints Azure et Bedrock restent plus chers.",
       "scores": {
         "agent-code": 90,
@@ -709,8 +715,8 @@
       "editeur": "Moonshot",
       "slug": "moonshotai/kimi-k3",
       "palier": "frontiere",
-      "prix_entree": 0.192,
-      "prix_sortie": 16,
+      "prix_entree": 1.5,
+      "prix_sortie": 7.5,
       "contexte": 1048576,
       "poids_ouverts": true,
       "europe": false,
@@ -722,7 +728,7 @@
       "empreinte": "1,56 To MXFP4, 64 accelerateurs recommandes",
       "vitesse": "moyenne",
       "statut": "actif",
-      "verifie_le": "2026-11-02",
+      "verifie_le": "2026-12-15",
       "note": "Le modele a poids ouverts le plus solide sur les agents a horizon long. Entree en cache a 0,30 $, decisif quand un agent renvoie le meme contexte a chaque tour.",
       "scores": {
         "agent-code": 85,
@@ -997,7 +1003,7 @@
       "editeur": "Z.ai",
       "slug": "z-ai/glm-5.3",
       "palier": "intermediaire",
-      "prix_entree": 0.0699,
+      "prix_entree": 0.0697,
       "prix_sortie": 1.4,
       "contexte": 1048576,
       "poids_ouverts": true,
@@ -1010,7 +1016,7 @@
       "empreinte": "756 Go FP8, 8x H200",
       "vitesse": "rapide",
       "statut": "actif",
-      "verifie_le": "2026-11-02",
+      "verifie_le": "2026-12-15",
       "note": "Meilleur poids ouverts sur Terminal-Bench 4.0 (41,8 %). Attention, le flagship n est plus sous MIT mais sous licence GLM-5.3 propre a Z.ai, contrairement a la variante Flash restee MIT.",
       "scores": {
         "agent-code": 82,
@@ -1177,8 +1183,8 @@
       "editeur": "DeepSeek",
       "slug": "deepseek/deepseek-v4-pro",
       "palier": "intermediaire",
-      "prix_entree": 0.747074,
-      "prix_sortie": 1.5063,
+      "prix_entree": 0.73022,
+      "prix_sortie": 1.5777,
       "contexte": 1048576,
       "poids_ouverts": true,
       "europe": false,
@@ -1190,7 +1196,7 @@
       "empreinte": "893 Go FP8, 3,2 To BF16",
       "vitesse": "moyenne",
       "statut": "actif",
-      "verifie_le": "2026-11-30",
+      "verifie_le": "2026-12-15",
       "note": "Prix heure creuse. Tarif plein a 1,32 $ / 3,96 $ depuis le 16/08/2026. Fenetre heures creuses entre 12H et 3h (heure ete France). Le mode reflexion genere beaucoup de tokens de sortie factures.",
       "scores": {
         "agent-code": 80,
@@ -1645,8 +1651,8 @@
       "editeur": "Z.ai",
       "slug": "z-ai/glm-5.3-flash",
       "palier": "micro",
-      "prix_entree": 0.0356,
-      "prix_sortie": 0.0815,
+      "prix_entree": 0.042,
+      "prix_sortie": 0.184,
       "contexte": 1048576,
       "poids_ouverts": true,
       "europe": false,
@@ -1658,7 +1664,7 @@
       "empreinte": "306 Gio FP8",
       "vitesse": "tres rapide",
       "statut": "actif",
-      "verifie_le": "2026-11-30",
+      "verifie_le": "2026-12-15",
       "note": "Plancher tarifaire du marche avec DeepSeek V4 Flash. La promotion de lancement a 0,075 / 0,25 $ a pris fin le 09/09/2026, les 0,15 / 0,50 $ affiches ici sont le tarif de liste. 1 M de contexte sans palier long contexte, poids MIT, 320 B pour 18 B actifs.",
       "scores": {
         "agent-code": 58,
